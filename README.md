@@ -212,4 +212,4 @@ Interested in Machine Learning, Generative AI, RAG Systems, and Cloud Technologi
 
 ⭐ If you find this project interesting, consider giving it a star!
 
-**Built with ❤️ using Python, AI & Cloud Technologies.**
+**Built with using Python, AI & Cloud Technologies.**
