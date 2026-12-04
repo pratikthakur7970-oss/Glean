@@ -1,4 +1,4 @@
-# 🚀 RAG Docker Azure Pipeline
+# RAG Docker Azure Pipeline
 
 ### AI-Powered Retrieval-Augmented Generation (RAG) Application
 
@@ -8,19 +8,19 @@ This project demonstrates how to build a modular RAG application that processes 
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
-- 📄 **Document Loading:** Load and process PDF documents.
-- ✂️ **Text Splitting:** Split documents into manageable chunks with configurable overlap.
-- 🧠 **Embeddings:** Convert text into vector representations.
-- 🗄️ **Vector Database:** Store and retrieve document embeddings.
-- 🔍 **Semantic Search:** Retrieve relevant document chunks based on user queries.
-- 🤖 **AI Response Generation:** Generate context-aware responses using retrieved information.
-- ⚡ **FastAPI:** Expose the RAG pipeline through API endpoints.
-- 🐳 **Docker:** Containerize the application for consistent deployment.
-- ☁️ **Azure Deployment:** Docker-based deployment configuration for Microsoft Azure.
+- **Document Loading:** Load and process PDF documents.
+- **Text Splitting:** Split documents into manageable chunks with configurable overlap.
+- **Embeddings:** Convert text into vector representations.
+- **Vector Database:** Store and retrieve document embeddings.
+- **Semantic Search:** Retrieve relevant document chunks based on user queries.
+- **AI Response Generation:** Generate context-aware responses using retrieved information.
+- **FastAPI:** Expose the RAG pipeline through API endpoints.
+- **Docker:** Containerize the application for consistent deployment.
+- **Azure Deployment:** Docker-based deployment configuration for Microsoft Azure.
 
-## 🏗️ Project Architecture
+## Project Architecture
 
 ```text
 User Query
@@ -50,7 +50,7 @@ LLM Response Generation
 Final Answer
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 RAG_Docker_Azure_Pipeline/
@@ -72,7 +72,7 @@ RAG_Docker_Azure_Pipeline/
 └── README.md             # Project documentation
 ```
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -86,7 +86,7 @@ RAG_Docker_Azure_Pipeline/
 | Microsoft Azure | Cloud deployment |
 | Uvicorn | ASGI server |
 
-## ⚙️ Installation & Setup
+## Installation and Setup
 
 ### 1. Clone the Repository
 
@@ -134,7 +134,7 @@ Open the API documentation:
 http://localhost:8000/docs
 ```
 
-## 🐳 Docker Deployment
+## Docker Deployment
 
 ### 1. Build Docker Image
 
@@ -166,7 +166,7 @@ docker logs rag-container
 http://localhost:8000/docs
 ```
 
-## ☁️ Microsoft Azure Deployment
+## Microsoft Azure Deployment
 
 The project includes a Dockerfile configured for container-based deployment.
 
@@ -179,7 +179,7 @@ Deployment workflow:
 5. Configure environment variables and required secrets.
 6. Access the deployed application through its Azure endpoint.
 
-## 🎯 Learning Outcomes
+## Learning Outcomes
 
 Through this project, I explored:
 
@@ -191,7 +191,7 @@ Through this project, I explored:
 - Containerizing applications using Docker.
 - Understanding cloud deployment workflows with Microsoft Azure.
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - Add authentication and user management.
 - Support additional document formats.
@@ -200,9 +200,9 @@ Through this project, I explored:
 - Implement monitoring and logging.
 - Add automated CI/CD deployment.
 
-## 👨‍💻 Author
+## Author
 
-**Pratik Thakur**
+**Pratik Kanpuriya**
 
 Aspiring Data Scientist | Python Developer | Generative AI Enthusiast
 
@@ -210,6 +210,6 @@ Interested in Machine Learning, Generative AI, RAG Systems, and Cloud Technologi
 
 ---
 
-⭐ If you find this project interesting, consider giving it a star!
+If you find this project interesting, consider giving it a star!
 
-**Built with using Python, AI & Cloud Technologies.**
+**Built using Python, AI, and Cloud Technologies.**
